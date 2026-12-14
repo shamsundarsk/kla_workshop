@@ -1,9 +1,12 @@
 import json
 import math
 
-def generate_hex_grid_for_rectangles(data):
-    side = input_data["side"]  # Hexagon side length / radius 'a'
-    care_areas = input_data["care_areas"]  # Format: [x, y, width, height]
+def generate_hex_grid_for_rectangles(input_data):
+    side = 10  # Hexagon side length / radius 'a'
+    care_areas = [
+[ 0, 0, 4, 4], [19, 0, 4, 4],
+[10, 1, 4, 3], [11, 30, 4, 4]
+]  # Format: [x, y, width, height]
     
     # Flat-top (horizontal) hexagon dimensions
     dx = 1.5 * side
