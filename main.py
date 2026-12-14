@@ -46,8 +46,10 @@ def flood_fill(rect, a):
     return result
 
 
-with open("input.json") as f:
+with open("Milestone1_input.json") as f:
     data = json.load(f)
+
+all_centres = []
 
 for d in data:
     total = []
@@ -57,6 +59,9 @@ for d in data:
 
     print("Total hexagons:", len(total))
     print("Centres:", total)
-    with open('output29.json', 'w') as f:
-        json.dump(total, f, indent=4)
+    all_centres.append(total)
+
+with open("outputvs.json", "w") as f:
+    json.dump(all_centres, f, indent=4)
         
+
