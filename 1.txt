@@ -1,3 +1,0 @@
-hi
-git remote add origin https://github.com/shamsundarsk/kla_workshop.git
-git push -u origin main
